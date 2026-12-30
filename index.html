@@ -3971,6 +3971,7 @@ const CO={sar:0,fug:0,bum:0,luna:0,zeu:0,refl:0,V:[]},okC=()=>!MISAct()&&!P.film
  cor=(fel,c)=>(x,z,y)=>{const v=veh('car',x,z,y,c,fel>3?0:fel);if(fel>3){const n=carMesh(v.col,v.k,{fel});scene.remove(v.g);v.g=n;v.g.fel=fel;seat(v.g,x,z,y)}return v},com=(k,t,n)=>{CO[k]=CO[k]?0:1;return t+(CO[k]?' pornit.':' oprit.')+(CO[k]&&n?' '+n:'')};
 const CODL=[
 ['*100#','500 de lei credit',()=>{SV.lei+=500;save();snd.cash();return'Credit: 500 lei. Mulțumim că sunteți alături de noi.'}],
+['*777#','Un milion de dolari',()=>{SV.lei+=4400000;save();snd.cash();dupa(260,()=>snd.cash());dupa(520,()=>snd.cash());return'Un milion de dolari, schimbat la colț: 4.400.000 de lei. Fiscul n-a văzut nimic.'}],
 ['*101#','Toate armele, cu gloanțe',()=>{toateArmele();return'Pachetul „Naș” a fost activat.'}],
 ['*102#','Viață și stamina la maximum',()=>{P.hp=100;P.stam=1;P.beat=0;if(P.arm!==undefined)P.arm=100;return'Sănătate curată.'}],
 ['*110#','Poliția te uită',()=>{P.caut=0;P.ascuns=0;P.zona=null;curataPol();return'Dosarul s-a pierdut. Se mai întâmplă.'}],
